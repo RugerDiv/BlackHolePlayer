@@ -40,7 +40,7 @@ https://blackholeplayer-app.pages.dev/updates/altstore.json
 3. Send `BLACKHOLE <code>` to @mzverose as a direct message.
 4. Complete the steps in the reply. This is done once and can include ads and joining the Telegram channel.
 
-The key does not expire and works on one device.
+The key does not expire and works on up to three devices.
 
 ## Features
 
