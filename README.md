@@ -1,91 +1,127 @@
 <div align="center">
 
-<img src="./images/icon.png" alt="Black Hole Player Icon" width="96">
+<img src="images/icon.png" alt="Black Hole Player app icon" width="96">
 
 # Black Hole Player
 
-**A spatial music player with kinetic synced lyrics, offline IndexedDB vaults, and ultra-lightweight native apps for Windows, Android, iOS, and Web.**
+**A free music player for Windows, Linux, iPhone and the web, with synced kinetic lyrics, Liquid Glass styles and offline playback.**
 
-[![Website](https://img.shields.io/badge/Website-blackholeplayer.netlify.app-ff453a?style=for-the-badge&labelColor=09070a)](https://blackholeplayer.netlify.app/)
-[![Windows](https://img.shields.io/badge/Windows-v1.3.2_EXE-f5f5f7?style=for-the-badge&labelColor=09070a)](https://blackholeplayer.netlify.app/downloads/BlackHolePlayer-Setup.exe)
-[![Android](https://img.shields.io/badge/Android-v1.4.4_APK-34d399?style=for-the-badge&labelColor=09070a)](https://blackholeplayer.netlify.app/downloads/BlackHolePlayer-arm64.apk)
-[![iOS](https://img.shields.io/badge/iOS-v1.0.0_IPA_%2B_PWA-60a5fa?style=for-the-badge&labelColor=09070a)](https://blackholeplayer.netlify.app/downloads/BlackHolePlayer-iOS.ipa)
+[![Windows 1.3.20](https://img.shields.io/badge/Windows-1.3.20-0078d4?style=for-the-badge)](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe)
+[![iPhone 1.1.0](https://img.shields.io/badge/iPhone_and_iPad-1.1.0-111111?style=for-the-badge)](https://blackholeplayer-app.pages.dev/)
+[![Linux 1.3.17](https://img.shields.io/badge/Linux-1.3.17-e95420?style=for-the-badge)](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb)
+![Android coming soon](https://img.shields.io/badge/Android-coming_soon-6b7280?style=for-the-badge)
 
-[Download Now](https://blackholeplayer.netlify.app/#download) · [Launch Web / iOS PWA](https://blackholeplayer.netlify.app/app/) · [SideStore / AltStore Source](https://blackholeplayer.netlify.app/altstore.json) · [Screenshots](#screenshots)
+### [Download for Windows](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe) · [Open on iPhone or web](https://blackholeplayer-app.pages.dev/) · [Download for Linux](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb)
 
-<br>
+[Website](https://blackholeplayer.pages.dev/) · [Telegram updates](https://t.me/blackholeplayer) · [Instagram @mzverose](https://www.instagram.com/mzverose/)
 
-<img src="./images/website-hero.png" alt="Black Hole Player official website and spatial music player" width="100%">
+<img src="images/desktop-classic.jpg" alt="Black Hole Player on Windows showing the album cover carousel and floating player dock" width="100%">
 
 </div>
 
----
+## Download
 
-## Official Downloads
-
-All official builds connect to the live edge backend so lyrics, search, playlists, and visual upgrades stay current automatically.
-
-| Platform | Version | Architecture / Format | Direct Download |
+| Device | What you get | Size | Link |
 | :--- | :--- | :--- | :--- |
-| **Windows Installer** | `v1.3.2` | 64-bit NSIS Setup (`.exe`, Rust host) | [BlackHolePlayer-Setup.exe](https://blackholeplayer.netlify.app/downloads/BlackHolePlayer-Setup.exe) |
-| **Windows Portable** | `v1.3.2` | Standalone Portable (`.exe`) | [BlackHolePlayer-Portable.exe](https://blackholeplayer.netlify.app/downloads/BlackHolePlayer-Portable.exe) |
-| **Android (Modern Phones)** | `v1.4.4` | `arm64-v8a` Signed APK (`15.6 MB`) | [BlackHolePlayer-arm64.apk](https://blackholeplayer.netlify.app/downloads/BlackHolePlayer-arm64.apk) |
-| **Android (Older 32-bit)** | `v1.4.4` | `armeabi-v7a` Signed APK (`14.3 MB`) | [BlackHolePlayer-armv7.apk](https://blackholeplayer.netlify.app/downloads/BlackHolePlayer-armv7.apk) |
-| **iOS (SideStore / AltStore)** | `v1.0.0` | Unsigned `.ipa` (`1.28 MB`) | [BlackHolePlayer-iOS.ipa](https://blackholeplayer.netlify.app/downloads/BlackHolePlayer-iOS.ipa) |
-| **iPhone Safari PWA & Web** | Live | Zero-install Progressive Web App | [blackholeplayer.netlify.app/app/](https://blackholeplayer.netlify.app/app/) |
+| Windows 10 and 11 (64-bit) | Installer, version 1.3.20 | 2.2 MB | [BlackHolePlayer-Setup.exe](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe) |
+| Windows 10 and 11 (64-bit) | Portable, no install | 5.6 MB | [BlackHolePlayer-Portable.exe](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Portable.exe) |
+| iPhone and iPad (iOS 15+) | Web app, nothing to install | | [blackholeplayer-app.pages.dev](https://blackholeplayer-app.pages.dev/) |
+| iPhone and iPad (iOS 15+) | IPA 1.1.0 for SideStore or AltStore | 1.2 MB | [BlackHolePlayer-iOS.ipa](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-iOS.ipa) |
+| Ubuntu, Debian, Mint | `.deb` package, version 1.3.17 | 7.2 MB | [BlackHolePlayer-Linux.deb](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb) |
+| Any modern browser | Web player | | [Open the player](https://blackholeplayer-app.pages.dev/) |
+| Android | Coming soon | | [Follow on Telegram](https://t.me/blackholeplayer) |
 
-> **iPhone AltStore / SideStore Repo URL:**
-> ```text
-> https://blackholeplayer.netlify.app/altstore.json
-> ```
+### Install on Windows
 
----
+1. Download and run `BlackHolePlayer-Setup.exe`.
+2. If Windows SmartScreen appears, choose **More info**, then **Run anyway**.
+3. Open Black Hole and enter your access key.
+
+### Install on iPhone or iPad
+
+1. Open [blackholeplayer-app.pages.dev](https://blackholeplayer-app.pages.dev/) in Safari (not inside Instagram).
+2. Tap **Share**, then **Add to Home Screen**.
+3. Open Black Hole from your Home Screen and enter your access key.
+
+Using SideStore or AltStore instead? Add this source:
+
+```text
+https://blackholeplayer-app.pages.dev/updates/altstore.json
+```
+
+### Install on Linux
+
+```bash
+sudo dpkg -i BlackHolePlayer-Linux.deb
+```
+
+## Get your free access key
+
+1. Follow [@mzverose](https://www.instagram.com/mzverose/) on Instagram.
+2. Open the app and copy the 4-character code on the login screen.
+3. Send this as a direct message: `BLACKHOLE <your code>`.
+4. Finish the short steps the reply links to (they can include ads and joining the Telegram channel). You do this once.
+5. Your key arrives and does not expire. One key covers one device.
+
+## Features
+
+- **Synced lyrics that move.** Words light up in time, and colour words appear in their own colour.
+- **Five player styles.** Classic, Liquid Glass, Cinematic, Stage and Video.
+- **New iPhone layout** with seven downloadable themes and share cards for posts and stories.
+- **Offline playback.** Save songs and play them without a connection.
+- **Your files and online search** in one library, with playlists and a queue.
+- **Game Mode on Windows.** When a game or app covers the player, it drops to music only.
 
 ## Screenshots
 
-| Spatial Stage & Lyric Typography | Smart Synced Lyrics & Presets |
+### Desktop
+
+| Liquid Glass | Cinematic |
 | :---: | :---: |
-| <img src="./images/stage-showcase.jpg" alt="Black Hole Player stage with floating Liquid Glass controls and kinetic lyrics" width="100%"> | <img src="./images/website-lyrics.png" alt="Smart synced lyrics and customizable typography fonts" width="100%"> |
+| <img src="images/desktop-liquid-glass.jpg" alt="Liquid Glass style with a glass clock and floating song stack"> | <img src="images/desktop-cinematic.jpg" alt="Cinematic style with the up next list beside the album carousel"> |
 
-| Liquid Glass Invite & Access Request | Multi-Platform Download Center |
-| :---: | :---: |
-| <img src="./images/login-liquid-glass.png" alt="Liquid Glass access screen with invite code and access request form" width="100%"> | <img src="./images/website-downloads.png" alt="Black Hole Player downloads page for Windows, Android, and iOS" width="100%"> |
+<img src="images/desktop-stage.jpg" alt="Stage style with full screen cover art behind the player controls" width="100%">
 
----
+### iPhone
 
-## Key Features
+<img src="images/iphone-screens.jpg" alt="Black Hole Player on iPhone: home screen and now playing screen with large synced lyrics" width="100%">
 
-- **3 Spatial Stages + Party Mode**: Switch between *Classic*, *Cinematic*, and *Stage* views, or trigger *Party* physics mode. Built-in hardware profiling automatically scales visual density cleanly on 2 GB–4 GB RAM Android phones without dropping desktop fidelity.
-- **Kinetic Synced Lyrics**: Duration-matched line and word timing with custom fonts, clean explicit/shout markers, and editable shared LRC sync.
-- **Offline Audio Vault**: Save individual tracks or entire imported playlists offline in your browser vault with zero network playback lag.
-- **Lightweight Rust Native Shells**: Windows runs with a `~13.1 MB` native Rust host instead of bloated wrappers; Android ships split `arm64-v8a` / `armeabi-v7a` binaries with R8 shrinking and native libraries; iOS bundles a compiled static core for responsive `WKWebView` playback.
-- **Protected Access & Device Binding**: Hardware-bound Ed25519 keys protect API leases. Request an invite code straight inside the Liquid Glass login screen if you are new.
+<img src="images/iphone-themes.jpg" alt="Four of the downloadable iPhone themes: indigo, lavender, magenta and electric" width="100%">
 
-<div align="center">
-  <img src="./images/ram-comparison.png" alt="Memory usage benchmark showing Black Hole Player native Rust footprint" width="85%">
-</div>
+<img src="images/iphone-share-cards.jpg" alt="Share cards with a lyric line, ready to post or add to a story" width="100%">
 
----
+## Questions
 
-## Quick Install Guides
+### Is Black Hole Player free?
+Yes. There is no subscription. A new key takes a one-time step that can include ads.
 
-### iPhone / iPad (Option A — No Computer Needed, Safari PWA)
-1. Open [blackholeplayer.netlify.app/app/](https://blackholeplayer.netlify.app/app/) in **Safari**.
-2. Tap **Share** (`□↑`) → **Add to Home Screen**.
-3. Open **Black Hole** from your home screen and enter your invite code (or tap **Request Invite Code**).
+### Is there an Android version?
+Not yet. It is coming soon, and the news will be posted on [Telegram](https://t.me/blackholeplayer).
 
-### iPhone / iPad (Option B — Native `.ipa` via SideStore or AltStore)
-1. Open SideStore or AltStore → **Sources** → tap **`+`** and add `https://blackholeplayer.netlify.app/altstore.json` (or open [`BlackHolePlayer-iOS.ipa`](https://blackholeplayer.netlify.app/downloads/BlackHolePlayer-iOS.ipa) directly).
-2. Install **Black Hole Player** (`iOS 15.0+`).
+### Does it work offline?
+Yes, for songs you have saved on the device.
 
-### Android (`v1.4.4`)
-1. Download the `arm64-v8a` APK (most phones built since 2018) or `armeabi-v7a` APK (older 32-bit devices).
-2. Allow installing from your browser/files app when prompted, open **Black Hole Player**, and sign in with your code or request access.
+### Why does Windows warn me about the installer?
+SmartScreen warns about apps from publishers it does not know yet. Compare the checksum below if you want to be sure the file is the one published here.
 
-### Windows (`v1.3.2`)
-1. Run `BlackHolePlayer-Setup.exe` (with automatic silent updates) or `BlackHolePlayer-Portable.exe`.
-2. If Windows SmartScreen asks for confirmation on first launch, choose **More info → Run anyway**.
+### Is this the same as the Android app called BlackHole?
+No. Black Hole Player is a separate project.
 
----
+## Checksums (SHA-256)
 
-*This public repository hosts release links, screenshots, and installation guides for Black Hole Player. Application source code and backend infrastructure remain private.*
+```text
+0c733312e0c73c91367babbf44fd79ae47dd8ae450fbd27bb4a53c42cdc0add4  BlackHolePlayer-Setup.exe
+3a5fdfeb506cd6e0eb88ffde2ea011f8d9b67c483c2bf2292ebeb9b1b395a465  BlackHolePlayer-Portable.exe
+f9ab51db4ffec474f6f4041ae2af3e3cb080696ec8fe056aac9f87e41a510df3  BlackHolePlayer-Linux.deb
+b6b226e4ae3792ef5132f75fdfa596672c6f5ee8cf594a29f85bdcf1e8d628b5  BlackHolePlayer-iOS.ipa
+```
+
+## Privacy and support
+
+Read the [privacy policy](https://blackholeplayer.pages.dev/privacy.html). For help or to delete your data, message [@mzverose](https://www.instagram.com/mzverose/).
+
+## License
+
+Free to use. Copyright © 2026 Ruger Flores, all rights reserved. See [LICENSE](LICENSE). This repository holds downloads, screenshots and guides; the source code is private.
+
+<sub>Last updated 23 December 2026.</sub>
