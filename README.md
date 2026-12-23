@@ -10,9 +10,9 @@ Music player for Windows, Linux, iPhone and the web, with synced lyrics and offl
 
 | Platform | Version | Download |
 | --- | --- | --- |
-| Windows 10 and 11, 64-bit | 1.3.20 | [Installer](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe) (2.2 MB) or [portable](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Portable.exe) (5.6 MB) |
-| Ubuntu, Debian, Mint | 1.3.17 | [.deb](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb) (7.2 MB) |
-| iPhone and iPad, iOS 15+ | 1.1.0 | [Web app](https://blackholeplayer-app.pages.dev/) or [.ipa](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-iOS.ipa) (1.2 MB) |
+| Windows 10 and 11, 64-bit | 1.3.23 | [Installer](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe) (2.2 MB) or [portable](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Portable.exe) (5.7 MB) |
+| Ubuntu, Debian, Mint | 1.3.23 | [.deb](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb) (7.2 MB) |
+| iPhone and iPad, iOS 15+ | 1.1.1 | [Web app](https://blackholeplayer-app.pages.dev/) or [.ipa](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-iOS.ipa) (1.2 MB) |
 | Android | | Coming soon |
 
 ### Windows
@@ -40,7 +40,7 @@ https://blackholeplayer-app.pages.dev/updates/altstore.json
 3. Send `BLACKHOLE <code>` to @mzverose as a direct message.
 4. Complete the steps in the reply. This is done once and can include ads and joining the Telegram channel.
 
-The key does not expire and works on up to three devices.
+The key does not expire and works on up to three devices. No Instagram? Get the key from the [Telegram bot](https://t.me/blackholeplayer_check_bot) instead.
 
 ## Features
 
@@ -50,6 +50,9 @@ The key does not expire and works on up to three devices.
 - Local files and online search in one library, with playlists and a queue
 - iPhone layout with seven downloadable themes and share cards
 - Game Mode on Windows: drops to audio only while a game or app covers the player
+- Lyric timing buttons on phones
+- Optional music video sound on PC
+- Keeps working through a backup server when the main one is down
 
 ## Screenshots
 
