@@ -10,6 +10,10 @@
 - Backup server support.
 - Fixed the offline re-check of access.
 
+### iOS 1.1.2
+- Reopens by itself when iOS stops the player because memory is low.
+- Music starts again after a call or Siri.
+
 ### iOS 1.1.1
 - Backup server support.
 

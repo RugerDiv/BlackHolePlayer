@@ -12,7 +12,7 @@ Music player for Windows, Linux, iPhone and the web, with synced lyrics and offl
 | --- | --- | --- |
 | Windows 10 and 11, 64-bit | 1.3.23 | [Installer](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe) (2.2 MB) or [portable](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Portable.exe) (5.7 MB) |
 | Ubuntu, Debian, Mint | 1.3.23 | [.deb](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb) (7.2 MB) |
-| iPhone and iPad, iOS 15+ | 1.1.1 | [Web app](https://blackholeplayer-app.pages.dev/) or [.ipa](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-iOS.ipa) (1.2 MB) |
+| iPhone and iPad, iOS 15+ | 1.1.2 | [Web app](https://blackholeplayer-app.pages.dev/) or [.ipa](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-iOS.ipa) (1.2 MB) |
 | Android | | Coming soon |
 
 ### Windows
