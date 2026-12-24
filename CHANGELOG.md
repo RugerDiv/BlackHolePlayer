@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-25
+
+### iOS 1.1.3
+- Changes for music to keep playing while the screen is locked.
+
+### Web player and Windows
+- Two new PC styles: Glass Library and Ambient.
+- Lyrics can circle the album cover in Ambient.
+
+### Phones
+- Four new themes: Instant, Deck, Poster and Crate.
+
 ## 2026-12-24
 
 ### Windows 1.3.24

@@ -12,7 +12,7 @@ Music player for Windows, Linux, iPhone and the web, with synced lyrics and offl
 | --- | --- | --- |
 | Windows 10 and 11, 64-bit | 1.3.24 | [Installer](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe) (2.2 MB) or [portable](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Portable.exe) (5.7 MB) |
 | Ubuntu, Debian, Mint | 1.3.24 | [.deb](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb) (8.4 MB) |
-| iPhone and iPad, iOS 15+ | 1.1.2 | [Web app](https://blackholeplayer-app.pages.dev/) or [.ipa](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-iOS.ipa) (1.2 MB) |
+| iPhone and iPad, iOS 15+ | 1.1.3 | [Web app](https://blackholeplayer-app.pages.dev/) or [.ipa](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-iOS.ipa) (1.2 MB) |
 | Android 7+ | 1.4.6 | [APK](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-arm64.apk) (14.9 MB) or [32-bit APK](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-armv7.apk) (13.7 MB) |
 
 ### Windows
@@ -45,7 +45,9 @@ The key does not expire and works on up to three devices. No Instagram? Get the 
 ## Features
 
 - Synced lyrics with word-by-word timing
-- Five player styles: Classic, Liquid Glass, Cinematic, Stage and Video
+- Player styles on PC: Classic, Liquid Glass, Cinematic, Stage, Video, and the new Glass Library and Ambient
+- Ambient style can circle the lyrics around the album cover
+- New phone themes: Instant, Deck, Poster and Crate
 - Offline playback for saved songs
 - Sound screen with room effects, spatial sound and an equalizer
 - Playlist import from a file (Exportify, Apple Music, CSV, text), with "Get all songs" for long Spotify playlists
@@ -58,6 +60,18 @@ The key does not expire and works on up to three devices. No Instagram? Get the 
 - Keeps working through a backup server when the main one is down
 
 ## Screenshots
+
+### New
+
+![Glass Library style on Windows](images/desktop-glass-library.jpg)
+
+| Ambient | Ambient with lyrics around the cover |
+| --- | --- |
+| ![Ambient style](images/desktop-ambient.jpg) | ![Ambient style with circling lyrics](images/desktop-ambient-lyrics.jpg) |
+
+![New phone themes: Instant, Deck, Poster and Crate](images/phone-themes-new.jpg)
+
+### More styles
 
 | Liquid Glass | Cinematic |
 | --- | --- |
