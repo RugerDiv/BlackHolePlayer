@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026-12-24
+
+### Windows 1.3.24
+- Finds songs from your own PC too, so a busy server matters less.
+- New mini player window.
+
+### Android 1.4.6
+- Updates itself from this version on.
+- Cover and seek bar in the notification.
+- New phone design with downloadable themes.
+
+### All apps and web player
+- New Sound screen: Room, Spatial and Equalizer.
+- Playlist import from a file and "Get all songs".
+- Choice of lyrics source.
+
 ## 2026-12-23
 
 ### Windows 1.3.23
