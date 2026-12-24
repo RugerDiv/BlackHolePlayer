@@ -10,10 +10,10 @@ Music player for Windows, Linux, iPhone and the web, with synced lyrics and offl
 
 | Platform | Version | Download |
 | --- | --- | --- |
-| Windows 10 and 11, 64-bit | 1.3.23 | [Installer](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe) (2.2 MB) or [portable](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Portable.exe) (5.7 MB) |
-| Ubuntu, Debian, Mint | 1.3.23 | [.deb](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb) (7.2 MB) |
+| Windows 10 and 11, 64-bit | 1.3.24 | [Installer](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe) (2.2 MB) or [portable](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Portable.exe) (5.7 MB) |
+| Ubuntu, Debian, Mint | 1.3.24 | [.deb](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb) (8.4 MB) |
 | iPhone and iPad, iOS 15+ | 1.1.2 | [Web app](https://blackholeplayer-app.pages.dev/) or [.ipa](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-iOS.ipa) (1.2 MB) |
-| Android | | Coming soon |
+| Android 7+ | 1.4.6 | [APK](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-arm64.apk) (14.9 MB) or [32-bit APK](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-armv7.apk) (13.7 MB) |
 
 ### Windows
 
@@ -47,6 +47,9 @@ The key does not expire and works on up to three devices. No Instagram? Get the 
 - Synced lyrics with word-by-word timing
 - Five player styles: Classic, Liquid Glass, Cinematic, Stage and Video
 - Offline playback for saved songs
+- Sound screen with room effects, spatial sound and an equalizer
+- Playlist import from a file (Exportify, Apple Music, CSV, text), with "Get all songs" for long Spotify playlists
+- Choice of lyrics source: Auto, LRCLIB or YouTube Music
 - Local files and online search in one library, with playlists and a queue
 - iPhone layout with seven downloadable themes and share cards
 - Game Mode on Windows: drops to audio only while a game or app covers the player
