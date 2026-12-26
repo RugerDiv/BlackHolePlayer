@@ -10,10 +10,10 @@ Music player for Windows, Linux, iPhone and the web, with synced lyrics and offl
 
 | Platform | Version | Download |
 | --- | --- | --- |
-| Windows 10 and 11, 64-bit | 1.3.26 | [Installer](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe) (2.22 MB) or [portable](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Portable.exe) (5.70 MB) |
-| Ubuntu, Debian, Mint | 1.3.25 | [.deb](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb) (8.37 MB) |
-| iPhone and iPad, iOS 15+ | 1.1.4 | [Web app](https://blackholeplayer-app.pages.dev/) or [.ipa](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-iOS.ipa) (1.24 MB) |
-| Android 7+ | 1.4.7 | [APK](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-arm64.apk) (15.0 MB) or [32-bit APK](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-armv7.apk) (13.7 MB) |
+| Windows 10 and 11, 64-bit | 1.3.27 | [Installer](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe) (2.22 MB) or [portable](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Portable.exe) (5.70 MB) |
+| Ubuntu, Debian, Mint | 1.3.27 | [.deb](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb) (8.38 MB) |
+| iPhone and iPad, iOS 15+ | 1.1.5 | [Web app](https://blackholeplayer-app.pages.dev/) or [.ipa](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-iOS.ipa) (1.24 MB) |
+| Android 7+ | 1.4.8 | [APK](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-arm64.apk) (15.0 MB) or [32-bit APK](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-armv7.apk) (13.7 MB) |
 
 ### Windows
 

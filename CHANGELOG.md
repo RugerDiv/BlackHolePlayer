@@ -2,6 +2,14 @@
 
 ## 2026-12-26
 
+### Windows 1.3.27, Linux 1.3.27, Android 1.4.8 & iOS 1.1.5
+- Windows 1.3.27: removed background scheduled updater tasks; persistent `MachineGuid` device ID so reinstalls match the same slot; Ed25519-signed updates.
+- Linux 1.3.27: added AppImage auto-updater (SHA-256 verified), `/etc/machine-id` persistent device ID on reinstall, and tested `.deb`/AppImage/portable builds on Ubuntu 22.04 and 24.04.
+- Android 1.4.8: persistent `ANDROID_ID` device ID matching on reinstall (signed release APKs, `versionCode 13`).
+- iOS 1.1.5: persistent Keychain device ID matching on reinstall and WKWebView bridge origin hardening.
+- Web player: Clear Glass crystal polish, Shot Studio `1:1 Square` and `9:16 Story` spacing fixes, and `Black Hole Chat` helper bot announcement.
+- Community & bot: 24/7 helper bot & moderation in `Black Hole Chat`, 8-language support (`EN`, `ES`, `PT`, `ID`, `VI`, `TH`, `AR`, `TL`), and optional `3 → 5` device bonus (`/bonus`).
+
 ### Windows 1.3.26
 - Fixed an open-and-close restart loop after restarting Windows.
 
