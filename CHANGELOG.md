@@ -1,6 +1,33 @@
 # Changelog
 
+## 2026-12-26
+
+### Windows 1.3.26
+- Fixed an open-and-close restart loop after restarting Windows.
+
+### Linux 1.3.25
+- Same Rust playback/search core as Windows 1.3.25, rebuilt on Ubuntu 22.04 for broader compatibility.
+
+### iOS 1.1.4
+- One-request sign-in, 25-minute auth cache, and server failover (`main` → `A16` → `CF2`).
+
+### Web player
+- Fixed Liquid Glass music video overlay so controls and Stage Clock stay clear.
+- Fixed the Suggested song bar overlapping buttons in Glass Library.
+- Blocked YouTube songs search your own device first before falling back to a 30-second sample.
+- Fixed Poster theme greeting wrapping mid-word on phones.
+- Fixed blank top space on iPhone Home.
+
+### Activation
+- Switched activation to [@blackholeplayer_check_bot](https://t.me/blackholeplayer_check_bot) on Telegram (legacy Instagram DM activation ended 2026-12-25).
+
 ## 2026-12-25
+
+### Windows 1.3.25 and Android 1.4.7
+- Playlists keep going by themselves if YouTube or the Wi-Fi stops, and after the app was closed.
+- Choice when adding a playlist: Play online or Download to this device.
+- Songs in Japanese, Korean and other languages now play the right song.
+- Song search on the device itself, and far fewer server requests.
 
 ### iOS 1.1.3
 - Changes for music to keep playing while the screen is locked.

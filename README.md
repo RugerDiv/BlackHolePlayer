@@ -10,14 +10,14 @@ Music player for Windows, Linux, iPhone and the web, with synced lyrics and offl
 
 | Platform | Version | Download |
 | --- | --- | --- |
-| Windows 10 and 11, 64-bit | 1.3.24 | [Installer](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe) (2.2 MB) or [portable](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Portable.exe) (5.7 MB) |
-| Ubuntu, Debian, Mint | 1.3.24 | [.deb](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb) (8.4 MB) |
-| iPhone and iPad, iOS 15+ | 1.1.3 | [Web app](https://blackholeplayer-app.pages.dev/) or [.ipa](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-iOS.ipa) (1.2 MB) |
-| Android 7+ | 1.4.6 | [APK](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-arm64.apk) (14.9 MB) or [32-bit APK](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-armv7.apk) (13.7 MB) |
+| Windows 10 and 11, 64-bit | 1.3.26 | [Installer](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe) (2.22 MB) or [portable](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Portable.exe) (5.70 MB) |
+| Ubuntu, Debian, Mint | 1.3.25 | [.deb](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb) (8.37 MB) |
+| iPhone and iPad, iOS 15+ | 1.1.4 | [Web app](https://blackholeplayer-app.pages.dev/) or [.ipa](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-iOS.ipa) (1.24 MB) |
+| Android 7+ | 1.4.7 | [APK](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-arm64.apk) (15.0 MB) or [32-bit APK](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-armv7.apk) (13.7 MB) |
 
 ### Windows
 
-Run the installer. It is not code-signed by a known publisher yet, so SmartScreen may warn you: choose **More info**, then **Run anyway**.
+Verify the published SHA-256 checksums on [blackholeplayer.pages.dev](https://blackholeplayer.pages.dev/) before running. Because the app does not have a commercial code-signing certificate yet, Windows SmartScreen may show an unknown publisher notice (**More info**, then **Run anyway**). Do not turn off SmartScreen or Smart App Control globally — if you prefer zero downloads, use the [web player](https://blackholeplayer-app.pages.dev/) in your browser.
 
 ### Linux
 
@@ -25,22 +25,23 @@ Run the installer. It is not code-signed by a known publisher yet, so SmartScree
 sudo dpkg -i BlackHolePlayer-Linux.deb
 ```
 
+For non-Debian distros, inspect the script first at [install-linux.sh](https://blackholeplayer.pages.dev/install-linux.sh) before running it.
+
 ### iPhone and iPad
 
 Open the [web player](https://blackholeplayer-app.pages.dev/) in Safari, tap **Share**, then **Add to Home Screen**. To install the .ipa with SideStore or AltStore, add this source:
 
 ```
-https://blackholeplayer-app.pages.dev/updates/altstore.json
+https://blackholeplayer.pages.dev/altstore.json
 ```
 
 ## Access key
 
-1. Follow [@mzverose](https://www.instagram.com/mzverose/) on Instagram.
-2. Copy the 4-character code from the app's login screen.
-3. Send `BLACKHOLE <code>` to @mzverose as a direct message.
-4. Complete the steps in the reply. This is done once and can include ads and joining the Telegram channel.
+1. Copy the random 4-character device code from the app's login screen.
+2. Open [@blackholeplayer_check_bot](https://t.me/blackholeplayer_check_bot) on Telegram and send the code.
+3. Join [@blackholeplayer](https://t.me/blackholeplayer), follow the short activation steps once, and receive your key.
 
-The key does not expire and works on up to three devices. No Instagram? Get the key from the [Telegram bot](https://t.me/blackholeplayer_check_bot) instead.
+The key works on up to three devices. Legacy Instagram DM activation ended on **December 25, 2026**. **Black Hole Player never asks for your Instagram password, Telegram login code, Apple ID password, or Spotify password.**
 
 ## Features
 
@@ -87,7 +88,7 @@ The key does not expire and works on up to three devices. No Instagram? Get the 
 
 ## Support
 
-Message [@mzverose](https://www.instagram.com/mzverose/) for help or to have your data deleted. See the [privacy policy](https://blackholeplayer.pages.dev/privacy.html).
+Message [@NorthDort](https://t.me/NorthDort) on Telegram for help or to have your data deleted. See the [privacy policy](https://blackholeplayer.pages.dev/privacy).
 
 ## License
 
