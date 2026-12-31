@@ -1,5 +1,17 @@
 # Changelog
 
+## 2027-01-01
+
+### Windows 1.3.28 and Linux 1.3.28
+
+- Theme Store: 11 new themes with moving previews, unlocked with credits. Themes that were free stay free.
+- Nine more lyric themes for computers are coming soon. Watch their previews in the store: Highlighted Text, Orange on Purple, Heart Letters, Big Word Stage, Line Hand-over, Word Wheel, Blue Poster, Packed Words and Mix.
+- Crimson Type, Orbit, Redshift, Slate and CD Stack.
+- Lyrics language: pronunciation in Latin letters and translation in 21 languages. Download a language once and it works offline.
+- New glass styles.
+- Get a key with the Telegram button and the app signs you in.
+- Windows: drag the notch to the top or a side of the screen.
+
 ## 2026-12-26
 
 ### Windows 1.3.27, Linux 1.3.27, Android 1.4.8 & iOS 1.1.5

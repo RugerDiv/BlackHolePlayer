@@ -10,8 +10,8 @@ Music player for Windows, Linux, iPhone and the web, with synced lyrics and offl
 
 | Platform | Version | Download |
 | --- | --- | --- |
-| Windows 10 and 11, 64-bit | 1.3.27 | [Installer](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe) (2.22 MB) or [portable](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Portable.exe) (5.70 MB) |
-| Ubuntu, Debian, Mint | 1.3.27 | [.deb](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb) (8.38 MB) |
+| Windows 10 and 11, 64-bit | 1.3.28 | [Installer](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Setup.exe) (5.64 MB) or [portable](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Portable.exe) (16.0 MB) |
+| Ubuntu, Debian, Mint | 1.3.28 | [.deb](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-Linux.deb) (7.75 MB) |
 | iPhone and iPad, iOS 15+ | 1.1.5 | [Web app](https://blackholeplayer-app.pages.dev/) or [.ipa](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-iOS.ipa) (1.24 MB) |
 | Android 7+ | 1.4.8 | [APK](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-arm64.apk) (15.0 MB) or [32-bit APK](https://blackholeplayer.pages.dev/downloads/BlackHolePlayer-armv7.apk) (13.7 MB) |
 
@@ -37,15 +37,18 @@ https://blackholeplayer.pages.dev/altstore.json
 
 ## Access key
 
-1. Copy the random 4-character device code from the app's login screen.
-2. Open [@blackholeplayer_check_bot](https://t.me/blackholeplayer_check_bot) on Telegram and send the code.
-3. Join [@blackholeplayer](https://t.me/blackholeplayer), follow the short activation steps once, and receive your key.
+1. In the app, press **Get free key on Telegram**.
+2. In [@blackholeplayer_check_bot](https://t.me/blackholeplayer_check_bot), press **Start**.
+3. Go back to the app. It signs you in by itself. You can also type the key.
 
-The key works on up to three devices. Legacy Instagram DM activation ended on **December 25, 2026**. **Black Hole Player never asks for your Instagram password, Telegram login code, Apple ID password, or Spotify password.**
+The key is free and works on 5 devices. Legacy Instagram DM activation ended on **December 25, 2026**. **Black Hole Player never asks for your Instagram password, Telegram login code, Apple ID password, or Spotify password.**
 
 ## Features
 
 - Synced lyrics with word-by-word timing
+- Lyrics in your language: pronunciation in Latin letters and automatic translation in 21 languages. Each language is downloaded once, then works offline on your device
+- Theme Store with 11 new themes: 5 for computers and 6 for phones
+- Coming soon: nine more lyric themes, already in the store as previews
 - Player styles on PC: Classic, Liquid Glass, Cinematic, Stage, Video, and the new Glass Library and Ambient
 - Ambient style can circle the lyrics around the album cover
 - New phone themes: Instant, Deck, Poster and Crate
@@ -63,6 +66,10 @@ The key works on up to three devices. Legacy Instagram DM activation ended on **
 ## Screenshots
 
 ### New
+
+Coming soon to the Theme Store:
+
+![Nine lyric themes, coming soon](images/lyric-themes.jpg)
 
 ![Glass Library style on Windows](images/desktop-glass-library.jpg)
 
