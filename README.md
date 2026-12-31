@@ -93,6 +93,20 @@ Coming soon to the Theme Store:
 
 ![Share cards on iPhone](images/iphone-share-cards.jpg)
 
+## Virus scan proof
+
+VirusTotal, scanned 2026-12-31: the Windows 1.3.28 installer was flagged by **0 of 69** scanners, and the portable file by **1 of 69** (Trapmine, an automatic machine-learning score). In our tests an empty Tauri window with none of the app code in it got the same Trapmine flag, so we believe it is a false positive.
+
+| Installer: 0 of 69 | Portable: 1 of 69 |
+| --- | --- |
+| [![VirusTotal installer report](https://blackholeplayer.pages.dev/assets/virustotal-setup.webp)](https://www.virustotal.com/gui/file/d4d157460efa8b32351aad0650706892d502ccfad701bccbb00fea6ffa041bb1) | [![VirusTotal portable report](https://blackholeplayer.pages.dev/assets/virustotal-portable.webp)](https://www.virustotal.com/gui/file/9fcab2b3e3f3c2738255317af6289a5708a3e6531bf9ad6a9d5e445583a50a45) |
+
+Checksums for every file: [https://blackholeplayer.pages.dev/security](https://blackholeplayer.pages.dev/security)
+
+## What people say
+
+[Reviews as text, each with its screenshot](https://blackholeplayer.pages.dev/reviews.txt) | [All screenshots](https://blackholeplayer.pages.dev/feedback)
+
 ## Support
 
 Message [@NorthDort](https://t.me/NorthDort) on Telegram for help or to have your data deleted. See the [privacy policy](https://blackholeplayer.pages.dev/privacy).
